@@ -4,16 +4,16 @@
     "url": "https://www.cocredo.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.cocredo.co.uk.ico",
     "slug": "cocredo",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.97%",
-    "uptimeMonth": "98.13%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "96.87%",
+    "uptimeMonth": "98.11%",
     "uptimeYear": "99.42%",
     "time": 2022,
-    "timeDay": 1877,
+    "timeDay": 1921,
     "timeWeek": 1917,
-    "timeMonth": 1979,
+    "timeMonth": 1968,
     "timeYear": 2022,
     "dailyMinutesDown": {
       "2026-03-01": 51,
@@ -23,7 +23,8 @@
       "2026-10-28": 340,
       "2026-11-25": 52,
       "2026-11-24": 460,
-      "2026-12-01": 306
+      "2026-12-01": 306,
+      "2026-12-05": 10
     }
   },
   {
@@ -37,11 +38,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.72%",
-    "time": 1790,
-    "timeDay": 1517,
-    "timeWeek": 1706,
-    "timeMonth": 1809,
-    "timeYear": 1790,
+    "time": 1789,
+    "timeDay": 1471,
+    "timeWeek": 1686,
+    "timeMonth": 1799,
+    "timeYear": 1789,
     "dailyMinutesDown": {
       "2026-06-05": 518,
       "2026-06-04": 513,
@@ -54,16 +55,16 @@
     "url": "https://apigw.cocredo.com/v1/hello",
     "icon": "https://icons.duckduckgo.com/ip3/apigw.cocredo.com.ico",
     "slug": "cocredoapi",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.02%",
-    "uptimeMonth": "98.15%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "96.97%",
+    "uptimeMonth": "98.14%",
     "uptimeYear": "99.42%",
     "time": 1802,
-    "timeDay": 1708,
+    "timeDay": 1720,
     "timeWeek": 1798,
-    "timeMonth": 1917,
+    "timeMonth": 1909,
     "timeYear": 1802,
     "dailyMinutesDown": {
       "2026-03-01": 51,
@@ -73,7 +74,8 @@
       "2026-10-28": 335,
       "2026-11-25": 52,
       "2026-11-24": 455,
-      "2026-12-01": 301
+      "2026-12-01": 301,
+      "2026-12-05": 5
     }
   },
   {
@@ -81,16 +83,16 @@
     "url": "https://xmlgw.cocredo.co.uk/v2-0/docs/",
     "icon": "https://icons.duckduckgo.com/ip3/xmlgw.cocredo.co.uk.ico",
     "slug": "cocredoxml",
-    "status": "up",
+    "status": "down",
     "uptime": "99.43%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "97.06%",
     "uptimeMonth": "98.18%",
     "uptimeYear": "99.43%",
     "time": 1946,
-    "timeDay": 1689,
+    "timeDay": 1750,
     "timeWeek": 1813,
-    "timeMonth": 1966,
+    "timeMonth": 1963,
     "timeYear": 1946,
     "dailyMinutesDown": {
       "2026-03-01": 50,
@@ -100,7 +102,8 @@
       "2026-10-28": 330,
       "2026-11-25": 52,
       "2026-11-24": 451,
-      "2026-12-01": 296
+      "2026-12-01": 296,
+      "2026-12-05": 0
     }
   }
 ]
