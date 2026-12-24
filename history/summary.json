@@ -4,16 +4,16 @@
     "url": "https://www.cocredo.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.cocredo.co.uk.ico",
     "slug": "cocredo",
-    "status": "down",
-    "uptime": "99.62%",
-    "uptimeDay": "93.17%",
-    "uptimeWeek": "99.02%",
-    "uptimeMonth": "99.78%",
-    "uptimeYear": "99.62%",
+    "status": "up",
+    "uptime": "99.60%",
+    "uptimeDay": "87.46%",
+    "uptimeWeek": "98.21%",
+    "uptimeMonth": "99.59%",
+    "uptimeYear": "99.60%",
     "time": 2014,
-    "timeDay": 0,
-    "timeWeek": 1872,
-    "timeMonth": 1876,
+    "timeDay": 2063,
+    "timeWeek": 1900,
+    "timeMonth": 1881,
     "timeYear": 2014,
     "dailyMinutesDown": {
       "2026-03-01": 51,
@@ -21,7 +21,7 @@
       "2026-06-04": 513,
       "2026-09-27": 176,
       "2026-10-28": 340,
-      "2026-12-24": 98
+      "2026-12-24": 181
     }
   },
   {
@@ -52,16 +52,16 @@
     "url": "https://apigw.cocredo.com/v1/hello",
     "icon": "https://icons.duckduckgo.com/ip3/apigw.cocredo.com.ico",
     "slug": "cocredoapi",
-    "status": "down",
-    "uptime": "99.62%",
-    "uptimeDay": "93.51%",
-    "uptimeWeek": "99.07%",
-    "uptimeMonth": "99.79%",
-    "uptimeYear": "99.62%",
+    "status": "up",
+    "uptime": "99.60%",
+    "uptimeDay": "87.79%",
+    "uptimeWeek": "98.26%",
+    "uptimeMonth": "99.60%",
+    "uptimeYear": "99.60%",
     "time": 1802,
-    "timeDay": 0,
-    "timeWeek": 1909,
-    "timeMonth": 1821,
+    "timeDay": 1764,
+    "timeWeek": 1888,
+    "timeMonth": 1820,
     "timeYear": 1802,
     "dailyMinutesDown": {
       "2026-03-01": 51,
@@ -69,7 +69,7 @@
       "2026-06-04": 513,
       "2026-09-27": 171,
       "2026-10-28": 335,
-      "2026-12-24": 93
+      "2026-12-24": 176
     }
   },
   {
@@ -77,16 +77,16 @@
     "url": "https://xmlgw.cocredo.co.uk/v2-0/docs/",
     "icon": "https://icons.duckduckgo.com/ip3/xmlgw.cocredo.co.uk.ico",
     "slug": "cocredoxml",
-    "status": "down",
-    "uptime": "99.63%",
-    "uptimeDay": "93.85%",
-    "uptimeWeek": "99.12%",
-    "uptimeMonth": "99.80%",
-    "uptimeYear": "99.63%",
+    "status": "up",
+    "uptime": "99.61%",
+    "uptimeDay": "88.13%",
+    "uptimeWeek": "98.30%",
+    "uptimeMonth": "99.61%",
+    "uptimeYear": "99.61%",
     "time": 1943,
-    "timeDay": 0,
-    "timeWeek": 1774,
-    "timeMonth": 1875,
+    "timeDay": 1984,
+    "timeWeek": 1804,
+    "timeMonth": 1878,
     "timeYear": 1943,
     "dailyMinutesDown": {
       "2026-03-01": 50,
@@ -94,7 +94,7 @@
       "2026-06-04": 513,
       "2026-09-27": 167,
       "2026-10-28": 330,
-      "2026-12-24": 89
+      "2026-12-24": 171
     }
   }
 ]
