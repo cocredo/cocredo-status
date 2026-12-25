@@ -4,11 +4,11 @@
     "url": "https://www.cocredo.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.cocredo.co.uk.ico",
     "slug": "cocredo",
-    "status": "up",
+    "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "75.15%",
-    "uptimeWeek": "96.45%",
-    "uptimeMonth": "99.18%",
+    "uptimeDay": "77.23%",
+    "uptimeWeek": "96.35%",
+    "uptimeMonth": "99.16%",
     "uptimeYear": "99.56%",
     "time": 2013,
     "timeDay": 1847,
@@ -22,7 +22,7 @@
       "2026-09-27": 176,
       "2026-10-28": 340,
       "2026-12-24": 189,
-      "2026-12-25": 170
+      "2026-12-25": 180
     }
   },
   {
@@ -37,7 +37,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.73%",
     "time": 1781,
-    "timeDay": 1660,
+    "timeDay": 1503,
     "timeWeek": 1568,
     "timeMonth": 1661,
     "timeYear": 1781,
@@ -53,12 +53,12 @@
     "url": "https://apigw.cocredo.com/v1/hello",
     "icon": "https://icons.duckduckgo.com/ip3/apigw.cocredo.com.ico",
     "slug": "cocredoapi",
-    "status": "up",
-    "uptime": "99.57%",
-    "uptimeDay": "75.81%",
-    "uptimeWeek": "96.54%",
-    "uptimeMonth": "99.20%",
-    "uptimeYear": "99.57%",
+    "status": "down",
+    "uptime": "99.56%",
+    "uptimeDay": "77.90%",
+    "uptimeWeek": "96.49%",
+    "uptimeMonth": "99.19%",
+    "uptimeYear": "99.56%",
     "time": 1803,
     "timeDay": 2070,
     "timeWeek": 1913,
@@ -71,7 +71,7 @@
       "2026-09-27": 171,
       "2026-10-28": 335,
       "2026-12-24": 179,
-      "2026-12-25": 170
+      "2026-12-25": 175
     }
   },
   {
@@ -79,9 +79,9 @@
     "url": "https://xmlgw.cocredo.co.uk/v2-0/docs/",
     "icon": "https://icons.duckduckgo.com/ip3/xmlgw.cocredo.co.uk.ico",
     "slug": "cocredoxml",
-    "status": "up",
+    "status": "down",
     "uptime": "99.57%",
-    "uptimeDay": "76.48%",
+    "uptimeDay": "78.57%",
     "uptimeWeek": "96.64%",
     "uptimeMonth": "99.23%",
     "uptimeYear": "99.57%",
