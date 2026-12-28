@@ -4,15 +4,15 @@
     "url": "https://www.cocredo.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.cocredo.co.uk.ico",
     "slug": "cocredo",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "81.68%",
-    "uptimeWeek": "89.40%",
-    "uptimeMonth": "97.56%",
+    "uptimeDay": "80.99%",
+    "uptimeWeek": "89.30%",
+    "uptimeMonth": "97.54%",
     "uptimeYear": "99.41%",
     "time": 2013,
-    "timeDay": 1949,
-    "timeWeek": 1954,
+    "timeDay": 2195,
+    "timeWeek": 1952,
     "timeMonth": 1893,
     "timeYear": 2013,
     "dailyMinutesDown": {
@@ -23,7 +23,8 @@
       "2026-10-28": 340,
       "2026-12-24": 189,
       "2026-12-25": 617,
-      "2026-12-27": 264
+      "2026-12-27": 264,
+      "2026-12-28": 10
     }
   },
   {
@@ -38,9 +39,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.74%",
     "time": 1780,
-    "timeDay": 1602,
-    "timeWeek": 1636,
-    "timeMonth": 1653,
+    "timeDay": 1620,
+    "timeWeek": 1630,
+    "timeMonth": 1652,
     "timeYear": 1780,
     "dailyMinutesDown": {
       "2026-06-05": 518,
@@ -54,15 +55,15 @@
     "url": "https://apigw.cocredo.com/v1/hello",
     "icon": "https://icons.duckduckgo.com/ip3/apigw.cocredo.com.ico",
     "slug": "cocredoapi",
-    "status": "up",
+    "status": "down",
     "uptime": "99.41%",
-    "uptimeDay": "82.01%",
-    "uptimeWeek": "89.59%",
-    "uptimeMonth": "97.60%",
+    "uptimeDay": "81.66%",
+    "uptimeWeek": "89.54%",
+    "uptimeMonth": "97.59%",
     "uptimeYear": "99.41%",
     "time": 1806,
-    "timeDay": 1924,
-    "timeWeek": 2002,
+    "timeDay": 2317,
+    "timeWeek": 1999,
     "timeMonth": 1850,
     "timeYear": 1806,
     "dailyMinutesDown": {
@@ -73,7 +74,8 @@
       "2026-10-28": 335,
       "2026-12-24": 179,
       "2026-12-25": 612,
-      "2026-12-27": 259
+      "2026-12-27": 259,
+      "2026-12-28": 5
     }
   },
   {
@@ -81,15 +83,15 @@
     "url": "https://xmlgw.cocredo.co.uk/v2-0/docs/",
     "icon": "https://icons.duckduckgo.com/ip3/xmlgw.cocredo.co.uk.ico",
     "slug": "cocredoxml",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "82.34%",
+    "uptimeDay": "82.33%",
     "uptimeWeek": "89.78%",
     "uptimeMonth": "97.65%",
     "uptimeYear": "99.42%",
     "time": 1945,
-    "timeDay": 2170,
-    "timeWeek": 1945,
+    "timeDay": 2031,
+    "timeWeek": 1949,
     "timeMonth": 1909,
     "timeYear": 1945,
     "dailyMinutesDown": {
@@ -100,7 +102,8 @@
       "2026-10-28": 330,
       "2026-12-24": 171,
       "2026-12-25": 605,
-      "2026-12-27": 254
+      "2026-12-27": 254,
+      "2026-12-28": 0
     }
   }
 ]
